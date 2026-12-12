@@ -50,7 +50,7 @@ gltf = { version = "1.4", default-features = false, features = ["import", "utils
 tobj = { version = "4", default-features = false }
 flate2 = "1"
 lz4_flex = { version = "0.11", default-features = false, features = ["safe-decode", "safe-encode"] }
-quick-xml = "0.41"
+quick-xml = "0.42.0"
 mikktspace = { version = "0.3", default-features = false, features = ["glam"] }
 proptest = "1"
 rmcp = { version = "3.5", default-features = false, features = ["server", "macros", "transport-io"] }
